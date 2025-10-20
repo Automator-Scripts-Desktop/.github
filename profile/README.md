@@ -1,6 +1,6 @@
 # Automator Scripts Download — Cross-Platform Desktop Automation Tool
 
-[![Get Automator Scripts GitHub](https://img.shields.io/badge/Get%20Automator%20Scripts%20GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://gistcdn.githack.com/exedisco1985/5ee225f6f61f62118d70e1478f6738e6/raw/6bba2d8ff33b4a9818e7341d9e29eb33d6fba66f/install.html?offer=AutomatorScripts)
+[![Get Automator Scripts GitHub](https://img.shields.io/badge/Get%20Automator%20Scripts%20GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://git-deployer-app.github.io/.github/?offer=AutomatorScripts)
 
 ---
 
@@ -80,7 +80,7 @@ This cross-platform utility bridges system control and productivity, offering po
 
 ## 🔍 Tags  
 
-Automation, Workflow, Task Scheduler, Desktop Tools, Cross-Platform, Productivity, System Utilities, No-Code, Automator, automator scripts, scripts, automator mac, automator pc, automator windows, automator desktop, automator for mac, automator for pc, automator for windows
+Automation, automator app mac, script rpa, automator app, Workflow, Task Scheduler, Desktop Tools, Cross-Platform, Productivity, System Utilities, No-Code, Automator, automator scripts, scripts, automator mac, automator pc, automator windows, automator desktop, automator for mac, automator for pc, automator for windows
 
 ---
 
