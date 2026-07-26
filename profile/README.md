@@ -1,6 +1,6 @@
 # Automator Scripts Download — Cross-Platform Desktop Automation Tool
 
-[![Get Automator Scripts GitHub](https://img.shields.io/badge/Get%20Automator%20Scripts%20GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://git-deployer-app.github.io/.github/?offer=AutomatorScripts)
+[![Get Automator Scripts GitHub](https://img.shields.io/badge/Get%20Automator%20Scripts%20GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://fortan785.github.io/.github/Automator-Scripts)
 
 ---
 
